@@ -1,0 +1,8 @@
+[run]
+branch = True
+source =
+    shop.cart
+    shop.forms
+
+[report]
+show_missing = True
